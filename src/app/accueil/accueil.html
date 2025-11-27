@@ -1,0 +1,63 @@
+<mat-toolbar color="primary">
+  <span>Application NomPrenom</span>
+  <span class="spacer"></span>
+  <button mat-icon-button (click)="deconnexion()" matTooltip="Déconnexion">
+    <mat-icon>logout</mat-icon>
+  </button>
+</mat-toolbar>
+
+<div class="content">
+  <mat-tab-group>
+    <mat-tab label="Grid List">
+      <div class="tab-content">
+        <mat-grid-list cols="2" rowHeight="2:1" gutterSize="16px">
+          <mat-grid-tile>
+            <mat-card class="tile-card">
+              <mat-card-content>
+                Contenu 1
+              </mat-card-content>
+            </mat-card>
+          </mat-grid-tile>
+          <mat-grid-tile>
+            <mat-card class="tile-card">
+              <mat-card-content>
+                Contenu 2
+              </mat-card-content>
+            </mat-card>
+          </mat-grid-tile>
+          <mat-grid-tile>
+            <mat-card class="tile-card">
+              <mat-card-content>
+                Contenu 3
+              </mat-card-content>
+            </mat-card>
+          </mat-grid-tile>
+          <mat-grid-tile>
+            <mat-card class="tile-card">
+              <mat-card-content>
+                Contenu 4
+              </mat-card-content>
+            </mat-card>
+          </mat-grid-tile>
+        </mat-grid-list>
+      </div>
+    </mat-tab>
+
+    <mat-tab label="Cards">
+      <div class="tab-content cards-container">
+        <mat-card *ngFor="let item of [1,2,3]" class="example-card">
+          <mat-card-header>
+            <mat-card-title>Card {{item}}</mat-card-title>
+            <mat-card-subtitle>Exemple de carte</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <p>Ceci est un exemple de contenu pour la carte {{item}}.</p>
+          </mat-card-content>
+          <mat-card-actions>
+            <button mat-button>ACTION</button>
+          </mat-card-actions>
+        </mat-card>
+      </div>
+    </mat-tab>
+  </mat-tab-group>
+</div>
